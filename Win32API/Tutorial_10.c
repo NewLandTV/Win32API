@@ -1,3 +1,5 @@
+// Creation Date: 2022.12.21. Wed, 15:02:58 (PM)
+// Modified Date: 2022.12.21. Wed, 15:02:58 (PM)
 #include <Windows.h>
 
 const char* className = "MyWindowApp";
@@ -91,7 +93,7 @@ void Main(HDC hdc)
 		
 		for (i = 0; i < 40; i++)
 		{
-			wsprintf(line, TEXT("¡á"));
+			wsprintf(line, TEXT("â– "));
 			TextOut(hdc, i * 15, row, line, lstrlen(line));
 			
 			Sleep(50);
