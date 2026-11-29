@@ -1,3 +1,5 @@
+// Creation Date: 2022.12.21. Wed, 14:55:11 (PM)
+// Modified Date: 2022.12.21. Wed, 14:58:06 (PM)
 #include <Windows.h>
 
 const char* className = "MyWindowApp";
@@ -85,7 +87,7 @@ void Main(HDC hdc)
 		}
 		else
 		{
-			strcat(str, TEXT("¦���Դϴ�.\n"));
+			strcat(str, TEXT("짝수입니다.\n"));
 		}
 	}
 	
