@@ -1,3 +1,5 @@
+// Creation Date: 2022.12.21. Wed, 10:21:18 (AM)
+// Modified Date: 2022.12.21. Wed, 11:51:25 (AM)
 #include <Windows.h>
 
 LRESULT CALLBACK WindowProcedure(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam);
