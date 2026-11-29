@@ -1,3 +1,5 @@
+// Creation Date: 2022.12.21. Wed, 13:55:13 (PM)
+// Modified Date: 2022.12.21. Wed, 13:59:10 (PM)
 #include <Windows.h>
 
 const char* className = "MyWindowApp";
